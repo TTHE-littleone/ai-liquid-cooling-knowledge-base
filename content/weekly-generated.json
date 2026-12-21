@@ -1,59 +1,43 @@
 {
-  "generatedAt": "2026-12-14T10:38:18.799Z",
+  "generatedAt": "2026-12-21T01:57:54.678Z",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-14"
+    "start": "2026-12-13",
+    "end": "2026-12-21"
   },
   "items": [
     {
-      "id": "1809c6cc9214",
-      "sourceId": "grc-products",
-      "sourceName": "GRC ICEraQ产品",
-      "region": "全球",
-      "type": "浸没产品",
-      "evidence": "D 线索待核验",
-      "title": "Explore ICEraQ Solutions",
-      "url": "https://www.grcooling.com/iceraq/#iceraq_systems",
-      "keywords": [
-        "ICEraQ"
-      ],
-      "score": 2,
-      "firstSeen": "2026-12-12T05:45:05.645Z",
-      "lastSeen": "2026-12-14T03:42:18.846Z",
-      "status": "待核验"
-    },
-    {
-      "id": "890cb4af37bc",
+      "id": "1f6e18b64224",
       "sourceId": "trendforce-liquid-penetration",
       "sourceName": "TrendForce AI液冷渗透率",
       "region": "全球",
       "type": "市场规模",
       "evidence": "D 线索待核验",
-      "title": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
-      "url": "https://www.trendforce.com/presscenter/news/20261209-13347.html",
+      "title": "EML and CW-DFB LD Chips Become Strategic Assets in the AI Era, with Demand Set to Reach 4.95 Billion Units by 2031, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261216-13355.html",
       "keywords": [
-        "AI"
+        "AI",
+        "chip"
       ],
-      "score": 2,
-      "firstSeen": "2026-12-09T11:04:06.757Z",
-      "lastSeen": "2026-12-14T03:42:18.846Z",
+      "score": 3,
+      "firstSeen": "2026-12-16T20:58:52.620Z",
+      "lastSeen": "2026-12-20T17:12:27.004Z",
       "status": "待核验"
     },
     {
-      "id": "be213fa5955e",
+      "id": "7ca3ddb7e557",
       "sourceId": "trendforce-liquid-penetration",
       "sourceName": "TrendForce AI液冷渗透率",
       "region": "全球",
       "type": "市场规模",
       "evidence": "D 线索待核验",
-      "title": "AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce",
-      "url": "https://www.trendforce.com/presscenter/news/20261208-13345.html",
+      "title": "Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26, with Custom Chip Business Driving Broadcom’s Industry-Leading Growth, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261218-13365.html",
       "keywords": [
-        "AI"
+        "chip"
       ],
       "score": 2,
-      "firstSeen": "2026-12-08T23:28:14.455Z",
-      "lastSeen": "2026-12-14T03:42:18.846Z",
+      "firstSeen": "2026-12-18T17:39:10.521Z",
+      "lastSeen": "2026-12-20T17:12:27.004Z",
       "status": "待核验"
     }
   ]
