@@ -1,15 +1,45 @@
 {
-  "generatedAt": "2026-10-01T07:12:52.079Z",
+  "generatedAt": "2027-01-01T08:30:17.552Z",
   "total": 26,
-  "online": 25,
-  "onlineRate": 0.9615,
+  "online": 19,
+  "onlineRate": 0.7308,
   "p0Total": 16,
-  "p0Online": 16,
-  "p0OnlineRate": 1,
+  "p0Online": 12,
+  "p0OnlineRate": 0.75,
   "failed": [
+    {
+      "id": "miit-green-dc",
+      "name": "工信部绿色数据中心",
+      "error": "fetch failed"
+    },
+    {
+      "id": "gd-drc",
+      "name": "广东省数据中心政策",
+      "error": "fetch failed"
+    },
+    {
+      "id": "ashrae-datacom",
+      "name": "ASHRAE Datacom",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "vertiv-liquid",
+      "name": "Vertiv液冷",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "submer-products",
+      "name": "Submer浸没产品",
+      "error": "HTTP 403"
+    },
     {
       "id": "cpc-everis",
       "name": "CPC Everis液冷快接",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "chemours-opteon",
+      "name": "Chemours Opteon两相工质",
       "error": "HTTP 403"
     }
   ]
